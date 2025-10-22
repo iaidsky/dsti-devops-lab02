@@ -1,0 +1,16 @@
+{
+  "name": "dsti-devops-lab02",
+  "version": "1.0.0",
+  "description": "Simple Express web server for DevOps lab",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "DSTI Student",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
